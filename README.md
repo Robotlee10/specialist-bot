@@ -10,8 +10,8 @@ are untouched.
 
 ```bash
 cd ~/workspace/specialist-bot
-python3 bot.py --once     # one poll cycle, then exit
-python3 bot.py            # loop, poll every 60s (POLL_SECONDS to change)
+python3 specialist_bot.py --once     # one poll cycle, then exit
+python3 specialist_bot.py            # loop, poll every 60s (POLL_SECONDS to change)
 ```
 
 - Prices come from Binance **public** REST (futures klines for the pump
@@ -66,7 +66,7 @@ one market-wide spike on 2026-11-23).
 
 | File | What it does |
 |---|---|
-| `bot.py` | main loop, per-module polling, env switches |
+| `specialist_bot.py` | main loop, per-module polling, env switches |
 | `config.py` | universe loader + hard blacklist enforcement |
 | `strategies.py` | pure strategy functions (pump entry/exits, RSI, spot exits) |
 | `engine.py` | paper positions, journal CSV, positions.json persistence |
