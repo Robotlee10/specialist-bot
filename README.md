@@ -1,5 +1,9 @@
 # Specialist Bot v1 — README
 
+**STATUS: ARCHIVED / STOPPED (2026-12-06).** Ahmad stopped this research line
+and removed the bot from his server. This repository is the sole archive of the
+bot and its research (see `research/`). Not running, not maintained.
+
 One bot, two researched strategies, a small studied universe, shared risk
 control. Built from `~/workspace/specialist-research/` (see DESIGN.md).
 **PAPER ONLY.** There is no live-order code anywhere in this project and no
